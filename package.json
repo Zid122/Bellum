@@ -1,0 +1,25 @@
+{
+  "name": "bellum",
+  "version": "1.0.0",
+  "description": "Discord bot",
+  "license": "ISC",
+  "author": "Zid",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@types/ms": "^2.1.0",
+    "better-sqlite3": "^12.4.5",
+    "discord.js": "^14.24.2",
+    "dotenv": "^17.2.3",
+    "fs": "^0.0.1-security",
+    "ms": "^2.1.3",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.15.6",
+    "pg": "^8.16.3"
+  }
+}
