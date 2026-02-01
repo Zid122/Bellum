@@ -6,7 +6,7 @@ const pool = new pg_1.Pool({
     host: 'localhost',
     database: `Bellum`,
     user: 'postgres',
-    password: `Astrid`,
+    password: `bellum`,
     port: 5432,
 });
 async function initDatabase() {
